@@ -55,10 +55,11 @@ GEMINI_MODEL=gemini-3.1-flash-lite
 & .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-## 새 배포
+## 배포
 
 ### Streamlit Community Cloud
 
+- 앱: https://ax-dx-dart-kam.streamlit.app/
 - 저장소: `jekim0725/ax-dx-lab`
 - 브랜치: `main`
 - Main file path: `projects/dart-kam-explorer/streamlit_app.py`
@@ -66,6 +67,7 @@ GEMINI_MODEL=gemini-3.1-flash-lite
 
 ### Vercel
 
+- 프록시: https://for-cpa-inky.vercel.app/api/dart_proxy
 - 저장소: `jekim0725/ax-dx-lab`
 - Root Directory: `projects/dart-kam-explorer`
 - 환경변수: `DART_API_KEY`, `DART_PROXY_TOKEN`

@@ -40,7 +40,7 @@ ax-dx-lab/
 
 ## 프로젝트
 
-- [DART KAM Explorer](projects/dart-kam-explorer/README.md): 최신 감사보고서의 핵심감사사항을 구조화하고 초보자가 이해하기 쉬운 설명을 제공합니다.
+- [DART KAM Explorer](projects/dart-kam-explorer/README.md): 최신 감사보고서의 핵심감사사항을 구조화하고 초보자가 이해하기 쉬운 설명을 제공합니다. [웹 앱](https://ax-dx-dart-kam.streamlit.app/)
 - [KOSPI 200 감사인 교차검증](projects/kospi200-auditor-verifier/README.md): KOSPI 200 기업의 최신 감사인을 OpenDART API와 공시 원문으로 수집하고 검증 상태를 기록합니다.
 
 ## 사용 방법
