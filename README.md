@@ -38,6 +38,10 @@ ax-dx-lab/
 - `templates/`: 새 프로젝트에서 필요한 문서만 복사해 사용하는 템플릿
 - `projects/`: 실제 프로젝트와 프로젝트별 기록
 
+## 프로젝트
+
+- [KOSPI 200 감사인 교차검증](projects/kospi200-auditor-verifier/README.md): KOSPI 200 기업의 최신 감사인을 OpenDART API와 공시 원문으로 수집하고 검증 상태를 기록합니다.
+
 ## 사용 방법
 
 1. `projects/` 아래에 새 프로젝트 폴더를 만듭니다.

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kospi200-auditor-verifier"
+version = "0.1.0"
+description = "KOSPI 200 기업의 최신 감사인을 OpenDART API와 공시 원문으로 교차검증합니다."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "lxml>=5.0",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
+
+[project.scripts]
+kospi200-auditors = "kospi200_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
