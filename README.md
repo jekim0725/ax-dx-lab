@@ -5,13 +5,13 @@ AX-DX Lab은 AI와 디지털 기술을 활용해 실제 문제를 해결하고, 
 
 ## 핵심 관점
 
-기본 흐름은 다음과 같습니다.
+기본 흐름.
 
 ```text
 문제 정의 → 설계 판단 → 구현 → 검증 → 한계 인식
 ```
 
-AI는 문제 해결을 위한 도구입니다. 문제 정의, 기술 선택, 검증 기준, 최종 판단은 사람이 책임집니다.
+AI는 문제 해결을 위한 도구입니다. 문제 정의, 기술 선택, 검증 기준, 최종 판단은 사람이 직접 책임.
 
 ## 저장소 구조
 
@@ -37,16 +37,16 @@ ax-dx-lab/
 
 ## 프로젝트
 
-- [DART KAM Explorer](projects/dart-kam-explorer/README.md): 최신 감사보고서의 핵심감사사항을 구조화하고 초보자가 이해하기 쉬운 설명을 제공합니다. [웹 앱](https://ax-dx-dart-kam.streamlit.app/)
-- [KOSPI 200 감사인 교차검증](projects/kospi200-auditor-verifier/README.md): KOSPI 200 기업의 최신 감사인을 OpenDART API와 공시 원문으로 수집하고 검증 상태를 기록합니다.
+- [DART KAM Explorer](projects/dart-kam-explorer/README.md): 최신 감사보고서의 핵심감사사항을 구조화하고 초보자가 이해하기 쉬운 설명을 제공. [웹 앱](https://ax-dx-dart-kam.streamlit.app/)
+- [KOSPI 200 감사인 교차검증](projects/kospi200-auditor-verifier/README.md): KOSPI 200 기업의 최신 감사인을 OpenDART API와 공시 원문으로 수집하고 검증 상태를 기록.
 
 ## 사용 방법
 
-1. `projects/` 아래에 새 프로젝트 폴더를 만듭니다.
-2. `templates/`에서 필요한 문서를 복사합니다.
-3. 구현 전에 `PROJECT.md`, `SPEC.md`, `TEST_PLAN.md`의 핵심 항목을 먼저 작성합니다.
-4. 중요한 선택은 `DECISIONS.md`, 진행 상황은 `STATUS.md`에 기록합니다.
-5. 프로젝트가 끝나면 `RETROSPECTIVE.md`로 회고합니다.
+1. `projects/` 아래에 새 프로젝트 폴더를 만듦.
+2. `templates/`에서 필요한 문서를 복사.
+3. 구현 전에 `PROJECT.md`, `SPEC.md`, `TEST_PLAN.md`의 핵심 항목을 먼저 작성.
+4. 중요한 선택은 `DECISIONS.md`, 진행 상황은 `STATUS.md`에 기록.
+5. 프로젝트가 끝나면 `RETROSPECTIVE.md`로 회고.
 
 프로젝트 규모와 위험에 맞게 필요한 문서만 사용.
 
